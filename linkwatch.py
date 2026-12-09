@@ -25,7 +25,7 @@ def read_log(text):
     records = []
     for line in text.splitlines():
         line = line.strip()
-        if not line:
+        if not line or line.startswith("#"):
             continue
         records.append(parse_line(line))
     return records
