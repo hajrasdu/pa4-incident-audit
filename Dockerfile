@@ -5,5 +5,5 @@ LABEL org.bytown.course=NET2008
 WORKDIR /app
 COPY linkwatch.py server.py ./
 COPY data/ ./data/
-EXPOSE 8080
+EXPOSE 8814
 CMD ["python", "server.py"]
