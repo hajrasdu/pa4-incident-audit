@@ -73,3 +73,8 @@ Fix: Changed the handler name from Restart Linkwatch to Restart linkwatch in ans
 
 Prevent: Make sure handler names and notify statements match exactly, including capitalization.
 
+##Optional
+R1: The HTTP service in optional/bytown.cfg referenced bytown-web instead of bytown-web-14. I corrected the host name so the service matches the defined host.
+
+R2: Line 19 of optional/events.ndjson used bytown-event instead of bytown-events. I corrected the index name so all events are sent to the same index.
+
